@@ -2,6 +2,7 @@ header.about=about
 header.projects=projects
 header.talks=talks
 header.contact=contact
+header.courses=courses & classes
 header.logoAria=Alexandra Raibolt home
 header.navAria=Main navigation
 header.languageSelector=Select language

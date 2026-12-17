@@ -2,6 +2,7 @@ header.about=sobre mí
 header.projects=proyectos
 header.talks=charlas
 header.contact=contacto
+header.courses=asignaturas y clases
 header.logoAria=Inicio de Alexandra Raibolt
 header.navAria=Navegación principal
 header.languageSelector=Seleccionar idioma
